@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Vaishnavi</h1>
-<h3 align="center">Backend Java Developer | Spring Boot | Microservices | REST APIs</h3>
+<h3 align="center">Software Developer | Spring Boot | Microservices | REST APIs</h3>
 
 ---
 
