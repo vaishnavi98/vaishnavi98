@@ -6,9 +6,9 @@
 ## 🚀 About Me  
 - 🎓 MS in Software Engineering, EPITA — Paris  
 - 💼 Software Developer with experience at **Ericsson** (5G Traffic Control) and **Cognizant (CTS)** (JB Hunt Logistics)  
-- 🔭 Currently building: **Students Attendance System** (Spring Boot + Angular)  
-- 🌱 Learning: **AWS**, **Kotlin**, and improving French  
-- 🎯 Goal: Secure a backend Java role in Paris  
+- 🔭 Currently building: **Booking Websites** and **Students Attendance System** (Spring Boot + Angular) and Freelance Projects  
+- 🌱 Learning: **AWS**, **Cloud & DevOps**, and improving French  
+- 🎯 Goal: Secure a Software Developer Java role  
 - 📫 Reach me at: **srarumugam6@gmail.com**
 
 ---
